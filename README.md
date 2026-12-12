@@ -1,6 +1,6 @@
 <div align="center">
 
-# Universal Brain Model
+# Bharat Brain Model
 
 ### One foundation model for EEG, MEG, iEEG, fMRI and fNIRS
 
